@@ -1,0 +1,141 @@
+<html>
+
+<head>
+    <title> Apex Bookshop & Statiners</title>
+
+<body>
+    <h1>📚 Apex Bookshop & Statiners</h1>
+    <p>Welcome to our school bookshop.Use the quick links below to jump straight to your sction:</p>
+
+    <ul>
+        <li><a href="#story-books">Story Books Section</a></li>
+        <li><a href="#textbooks">TextBooks Sections</a></li>
+        <li><a href="#order-from">Place an Order</a></li>
+    </ul>
+
+<hr>
+
+    <h2 id="story-books">📖Story Book Selections</h2>
+
+<table border="1" cellpadding="10" cellspacing="0" width="100">
+    <thead>
+        <tr>
+            <th>Book Cover</th>
+            <th>Book Title & Details</th>
+            <th>Price</th>
+            <th>Availability</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr>
+            <td align="center">
+                <img src="images.jpeg" alt="The Secret Island Cover" width="80">
+            </td>
+            <td>
+                <h3>The Secret Island</h3>
+                <p><strong>Author:</strong>Enid Blyton</p>
+                <p>An exciting adventure story about four children spending their holidays on a hidden islnad</p>
+            </td>
+            <td>Rs.850.00</td>
+            <td>In Stock</td>
+        </tr>
+
+        <tr>
+            <td align="center">
+                <img src="images (1).jpeg" alt="Madol Doova Cover" width="80">
+            </td>
+            <td>
+                <h3>Madol Doova</h3>
+                <p><strong>Author:</strong>Martin Wickramasinghe</p>
+                <p>A classic sinhalese novel translated into English, showcasing the lives of teenage boys on an isolated island.</p>
+            </td>
+            <td>Rs.600.00</td>
+            <td>In Stock</td>
+        </tr>
+    </tbody>
+</table>
+
+<p><a href="#">🔺 Back to Top</a></p>
+<hr>
+
+<h2 id="textbooks">📝 School Textbooks</h2>
+
+<table border="1" cellepadding="10" cellspacing="0" width="100">
+    <th>
+        <tr>
+            <th>Subject</th>
+            <th>Grade</th>
+            <th>Medium</th>
+            <th>Price</th>
+            <th>Status</th>
+        </tr>
+    </th>
+    <tb>
+        <tr>
+            <td>Information & Communication technology (ICT)</td>
+            <td>Grade 10 / 11</td>
+            <td>English Medium</td>
+            <td>Rs.450.00</td>
+            <td>Availabile</td>
+        </tr>
+        <tr>
+            <td>Mathematics</td>
+            <td>Grade 11</td>
+            <td>English Medium</td>
+            <td>Rs.520.00</td>
+            <td><del>Out of stock</del></td>
+        </tr>
+    </tb>
+</table>
+
+<p><a href="#">🔺Bck to Topic</a></p>
+<hr>
+
+<h2 id="order-form">🛒Quick Oreder Rederation</h2>
+<p>Fill out this form to reseve your books before coming to thr store</p>
+
+<form>
+    <fieldset>
+        <legend>Order Details</legend>
+        <p>
+            <label for="student-no">Student Admission No:</label><br>
+            <input type="text" id="student-no" name="studentNo" placeholder="e.g., ST-1234" required>
+
+        </p>
+        <p>
+            <label for="book-select">Select Book To Reseve:</label><br>
+            <select id="book-select" name="selectBook">
+                <option value="secret-island">The Secret Island (Rs.850.00)</option>
+                <option value="madol-doova">Madol Doova (Rs.600.00)</option>
+                <option value="ict">ICT Textbook (Rs.450.00)</option>
+                <option value="maths">Mathematics Textbook (Rs.520.00)</option>
+            </select>
+
+        </p>
+        <p>
+            <label for="collection-date">Preferred Collection Date:</label><br>
+            <input type="date" id="collection-date" name="coolectionDate" required>
+        </p>
+        <p>    
+            <label for="notes">Special Notes / Instructions:</label>
+            <textarea id="notes" name="speacialNotes" rows="5" cols="50" placeholder="Any specific requirements..."></textarea>
+        </p>
+        <p>
+            <input type="submit" value="Submit Reservation">
+            <input type="reset" value="Reset Form">
+        </p>
+    </fieldset>
+</form>
+
+<hr>
+
+<footer>
+    <p>&copy; 2026 Apex School Bookshop Management System.</p>
+</footer>
+        
+</body>
+
+</head>
+
+</html>
